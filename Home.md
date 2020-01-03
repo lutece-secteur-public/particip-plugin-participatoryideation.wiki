@@ -1,1 +1,1 @@
-Welcome to the particip-plugin-participatoryideation wiki!
+Welcome to the particip-plugin-participatoryideation wiki !
